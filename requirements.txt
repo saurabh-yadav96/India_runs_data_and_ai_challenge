@@ -1,0 +1,3 @@
+# Redrob Hackathon - requirements
+# rank.py uses only stdlib (csv, json, re, argparse, time, collections)
+# No external dependencies required.

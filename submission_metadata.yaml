@@ -1,0 +1,58 @@
+# Redrob Hackathon — Submission Metadata
+# Update fields below with your team's information before submitting.
+
+team_name: "your-team-name-here"
+
+primary_contact:
+  name: "Full Name"
+  email: "primary@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Member 1 Full Name"
+    email: "member1@example.com"
+    role: "ML Engineer"
+  - name: "Member 2 Full Name"
+    email: "member2@example.com"
+    role: "Data Engineer"
+
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "MacBook Pro M2"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "macOS 14.2"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude"
+  - "GitHub Copilot"
+
+ai_usage_summary: |
+  Used for code architecture discussion, code review, and documentation.
+  No candidate data was fed to any LLM. All ranking logic is hand-tuned
+  rule-based scoring with explicit anti-gaming measures.
+
+methodology_summary: |
+  Seven-component rule-based ranker: title alignment (25%), AI/ML skills with
+  keyword-stuffer detection (20%), career history with product vs consulting
+  differentiation (20%), behavioral signals (12%), experience curve (8%),
+  location preference (5%), and education (5%). Honeypot detection and
+  consulting-only penalty filter out trap candidates. Runs in ~10s for 100K
+  candidates on CPU with zero external dependencies.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
